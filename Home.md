@@ -1,5 +1,9 @@
 # Introduction
 
+# Data Workflow
+
+![Data Workflow](https://github.com/wri/cities-dataportal-exposure/blob/main/imgs/Indicators_amenity_exposure_LST.jpg)
+
 # Datasets
 
 | Dataset | Source |  Data integration scripts | Data description | Data storage path | Format | Data exploration |
