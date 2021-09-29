@@ -38,7 +38,8 @@ var month_end = 9;
 var use_ndvi = true;
 ```
 # Assessing amenity exposure
-## Exposure characterization
+
+## Amenity exposure definition
 
 Amenity exposure to heat may be quantified simply as the heat value (as collected from Landsat) at the amenity location. Since our goal consists of identifying the most exposed amenities within each city, we need to define an indicator that may inform us about within city variability of exposed amenities.
 Two methods have been explored for quantifying amenity exposure to heat:
@@ -50,4 +51,20 @@ Two methods have been explored for quantifying amenity exposure to heat:
 - **Deviation from average amenity heat value**: It consists of computing for each amenity a deviation ratio to the whole average amenities heat.
 
 <img src="https://render.githubusercontent.com/render/math?math=Exposure_{amenity} = (\frac {Heat_{amenity}}{\overline{Heat_{All Amenities}}} * 100) - 100">
+
+## Sector exposure definition
+
+Two metrices are provided in order to characterize sectors' exposure to heat:
+
+- **Average deviation ratio by sector**: It consists of computing the average deviation ratio of amenities at the sector level. 
+
+- **Percent of exposed amenities**: It consists of computing for each sector the percent of amenities with heat value above the average.
+
+## Exposure Index
+
+Amenity exposure level depends on two components: Number of amenities and heat values.
+
+<img src="https://render.githubusercontent.com/render/math?math=ExposureLevel_{cell} =\sum_{x = i}^{nb_{cells}} NumberOfAmenities_{i} * Exposure_{amenity}_{i}">
+
+
 
