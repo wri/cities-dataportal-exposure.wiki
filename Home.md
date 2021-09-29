@@ -1,4 +1,9 @@
-# Introduction
+# Context
+
+As a part of the Data Portal for Cities project, this work aims at providing a prototype tool for helping cities in climate hazards adaptation planning. 
+
+The following document describes the methodological framework used for computing indicators on amenity exposure to heat hazards.
+
 
 # Data Workflow
 
@@ -65,10 +70,12 @@ Two metrices are provided in order to characterize sectors' exposure to heat:
 
 ## Exposure Index
 
-Amenity exposure level depends on two components: Number of amenities and heat values.
+Amenity exposure level depends on two components: Number of amenities and heat deviation ratio. In order to identify the location of exposure hotspots, we propose here to compute an exposure index by spatially weighting the number of amenities by the heat deviation ratio as expressed by the following equations:
 
+- Computing exposure index values:
 <img src="https://render.githubusercontent.com/render/math?math=ExposureLevel_{cell} =\sum_{x = i}^{nb_{cells}} NumberOfAmenities_{i} * Exposure_{amenity}_{i}">
 
+- Normalizing the exposure index:
 <img src="https://render.githubusercontent.com/render/math?math=ExposureIndex_{cell} = \frac {ExposureLevel_{cell} - min(ExposureLevel_{city})}{max(ExposureLevel_{city}) - min(ExposureLevel_{city})}">
 
 
@@ -77,6 +84,8 @@ Amenity exposure level depends on two components: Number of amenities and heat v
 - **Amenity data coverage:** In this analysis we used amenity deata provided by Open Street Map API. Since the data is not complete and may differ between cities, our results are biased by data coverage. More efforts are then needed for evaluating data coverage and integratin other datasources such as [Google Places API](https://developers.google.com/maps/documentation/places/web-service/overview) or [Google Open Buildings dataset](https://sites.research.google/open-buildings/).
 
 - **Definition of heat hazard**
+
+- **Definition of the most relevant administrative level in the boundaries data**
 
 
 
