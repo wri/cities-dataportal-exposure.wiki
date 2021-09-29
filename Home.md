@@ -67,4 +67,13 @@ Amenity exposure level depends on two components: Number of amenities and heat v
 <img src="https://render.githubusercontent.com/render/math?math=ExposureLevel_{cell} =\sum_{x = i}^{nb_{cells}} NumberOfAmenities_{i} * Exposure_{amenity}_{i}">
 
 
+## Limitations & Perspectives
+
+- **Amenity data coverage:** In this analysis we used amenity deata provided by Open Street Map API. Since the data is not complete and may differ between cities, our results are biased by data coverage. More efforts are then needed for evaluating data coverage and integratin other datasources such as [Google Places API](https://developers.google.com/maps/documentation/places/web-service/overview) or [Google Open Buildings dataset](https://sites.research.google/open-buildings/).
+
+- **Definition of heat hazard**
+
+
+
+
 
