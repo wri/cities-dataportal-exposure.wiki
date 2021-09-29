@@ -26,7 +26,8 @@ In order to provide exposure indicators by sector, we associated each amenity wi
 
 ## Land Surface Temperature (LST)
 
-Land Surface Temperature estimation within the city boundary is based on Landsat data. In order to collecte this data, we used an open source library provided by `Sofia L. Ermida` based on the Google Earth Engine ([Link to the artilce](https://www.mdpi.com/2072-4292/12/9/1471)). The following parameters are used for collecting LST data for each city:
+Land Surface Temperature estimation within the city boundary is based on Landsat data provided with high spatial resolution (30m). In order to collect this data, we used an open source library provided by `Sofia L. Ermida` based on the Google Earth Engine ([Link to the artilce](https://www.mdpi.com/2072-4292/12/9/1471)). We extracted for each city an average heat value for a 3 months period corresponding to the hot season.
+Here is an example of parameters used for collecting LST data for the city of 'Marroco':
  
 ``` js
 var satellite = 'L8';
@@ -36,5 +37,17 @@ var month_start = 6;
 var month_end = 9;
 var use_ndvi = true;
 ```
+# Assessing amenity exposure
+## Exposure characterization
 
+Amenity exposure to heat may be quantified simply as the heat value (as collected from Landsat) at the amenity location. Since our goal consists of identifying the most exposed amenities within each city, we need to define an indicator that may inform us about within city variability of exposed amenities.
+Two methods have been explored for quantifying amenity exposure to heat:
+- **Deviation from city average heat value**: It consists of comparing each amenity heat value with the city average heat value (considered hence as exposure threshold). 
+
+<img src="https://render.githubusercontent.com/render/math?math=Exposure_{amenity} = (\frac {Heat_{amenity}}{HeatThreshold_{city}} * 100) - 100">
+
+\overline{x}
+- **Deviation from average amenity heat value**: It consists of computing for each amenity a deviation ratio to the whole average amenities heat.
+
+<img src="https://render.githubusercontent.com/render/math?math=Exposure_{amenity} = (\frac {Heat_{amenity}}{\overline{Heat_{All Amenities}}} * 100) - 100">
 
