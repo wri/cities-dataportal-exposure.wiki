@@ -51,7 +51,6 @@ Two methods have been explored for quantifying amenity exposure to heat:
 
 <img src="https://render.githubusercontent.com/render/math?math=Exposure_{amenity} = (\frac {Heat_{amenity}}{HeatThreshold_{city}} * 100) - 100">
 
-\overline{x}
 - **Deviation from average amenity heat value**: It consists of computing for each amenity a deviation ratio to the whole average amenities heat.
 
 <img src="https://render.githubusercontent.com/render/math?math=Exposure_{amenity} = (\frac {Heat_{amenity}}{\overline{Heat_{All Amenities}}} * 100) - 100">
@@ -69,6 +68,8 @@ Two metrices are provided in order to characterize sectors' exposure to heat:
 Amenity exposure level depends on two components: Number of amenities and heat values.
 
 <img src="https://render.githubusercontent.com/render/math?math=ExposureLevel_{cell} =\sum_{x = i}^{nb_{cells}} NumberOfAmenities_{i} * Exposure_{amenity}_{i}">
+
+<img src="https://render.githubusercontent.com/render/math?math=ExposureIndex_{cell} = \frac {ExposureLevel_{cell} - min(ExposureLevel_{city})}{max(ExposureLevel_{city}) - min(ExposureLevel_{city})}">
 
 
 ## Limitations & Perspectives
